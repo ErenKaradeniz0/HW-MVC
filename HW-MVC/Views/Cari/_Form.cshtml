@@ -1,0 +1,56 @@
+@model CariViewModel
+
+<div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <label asp-for="CariKodu" class="form-label"></label>
+        <span class="text-danger" aria-hidden="true">*</span>
+        <input asp-for="CariKodu" class="form-control" autocomplete="off" />
+        <span asp-validation-for="CariKodu" class="text-danger"></span>
+    </div>
+    <div class="col-md-8">
+        <label asp-for="Unvan" class="form-label"></label>
+        <span class="text-danger" aria-hidden="true">*</span>
+        <input asp-for="Unvan" class="form-control" autocomplete="organization" />
+        <span asp-validation-for="Unvan" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-6">
+        <label asp-for="Telefon" class="form-label"></label>
+        <input asp-for="Telefon" class="form-control" autocomplete="tel" placeholder="Örn. 0555 555 55 55" />
+        <span asp-validation-for="Telefon" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Eposta" class="form-label"></label>
+        <input asp-for="Eposta" class="form-control" autocomplete="email" placeholder="ornek@firma.com" />
+        <span asp-validation-for="Eposta" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-4">
+        <label asp-for="VergiNumarasi" class="form-label"></label>
+        <input asp-for="VergiNumarasi" class="form-control" inputmode="numeric" autocomplete="off" />
+        <span asp-validation-for="VergiNumarasi" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Sehir" class="form-label"></label>
+        <input asp-for="Sehir" class="form-control" autocomplete="address-level1" />
+        <span asp-validation-for="Sehir" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Ilce" class="form-label"></label>
+        <input asp-for="Ilce" class="form-control" autocomplete="address-level2" />
+        <span asp-validation-for="Ilce" class="text-danger"></span>
+    </div>
+
+    <div class="col-12">
+        <label asp-for="Adres" class="form-label"></label>
+        <textarea asp-for="Adres" class="form-control" rows="3" autocomplete="street-address"></textarea>
+        <span asp-validation-for="Adres" class="text-danger"></span>
+    </div>
+    <div class="col-12">
+        <label asp-for="Aciklama" class="form-label"></label>
+        <textarea asp-for="Aciklama" class="form-control" rows="3"></textarea>
+        <span asp-validation-for="Aciklama" class="text-danger"></span>
+    </div>
+</div>

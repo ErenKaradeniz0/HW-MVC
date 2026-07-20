@@ -1,0 +1,63 @@
+@model StokViewModel
+
+<div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <label asp-for="StokKodu" class="form-label"></label>
+        <span class="text-danger" aria-hidden="true">*</span>
+        <input asp-for="StokKodu" class="form-control" autocomplete="off" />
+        <span asp-validation-for="StokKodu" class="text-danger"></span>
+    </div>
+    <div class="col-md-8">
+        <label asp-for="StokAdi" class="form-label"></label>
+        <span class="text-danger" aria-hidden="true">*</span>
+        <input asp-for="StokAdi" class="form-control" autocomplete="off" />
+        <span asp-validation-for="StokAdi" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-4">
+        <label asp-for="Birim" class="form-label"></label>
+        <span class="text-danger" aria-hidden="true">*</span>
+        <select asp-for="Birim" class="form-select">
+            <option value="">Seçiniz...</option>
+            <option value="Adet">Adet</option>
+            <option value="Kutu">Kutu</option>
+            <option value="Kilogram">Kilogram</option>
+            <option value="Litre">Litre</option>
+            <option value="Metre">Metre</option>
+            <option value="Paket">Paket</option>
+        </select>
+        <span asp-validation-for="Birim" class="text-danger"></span>
+    </div>
+    <div class="col-md-8">
+        <label asp-for="Barkod" class="form-label"></label>
+        <input asp-for="Barkod" class="form-control" inputmode="numeric" autocomplete="off" />
+        <span asp-validation-for="Barkod" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-4">
+        <label asp-for="SatisFiyati" class="form-label"></label>
+        <div class="input-group">
+            <input asp-for="SatisFiyati" class="form-control" inputmode="decimal" />
+            <span class="input-group-text">₺</span>
+        </div>
+        <span asp-validation-for="SatisFiyati" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="StokMiktari" class="form-label"></label>
+        <input asp-for="StokMiktari" class="form-control" inputmode="decimal" />
+        <span asp-validation-for="StokMiktari" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="KdvOrani" class="form-label"></label>
+        <input asp-for="KdvOrani" class="form-control" inputmode="numeric" />
+        <span asp-validation-for="KdvOrani" class="text-danger"></span>
+    </div>
+
+    <div class="col-12">
+        <label asp-for="Aciklama" class="form-label"></label>
+        <textarea asp-for="Aciklama" class="form-control" rows="3"></textarea>
+        <span asp-validation-for="Aciklama" class="text-danger"></span>
+    </div>
+</div>

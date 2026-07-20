@@ -1,0 +1,21 @@
+@model CariViewModel
+
+@{
+    ViewData["Title"] = "Cari Kartı Tanımlama";
+}
+
+<div class="page-header">
+    <h1 class="h3 mb-1">Cari Kartı Tanımlama</h1>
+</div>
+
+<div class="card">
+    <div class="card-body p-4">
+        <form asp-action="Create" method="post">
+            <partial name="_Form" model="Model" />
+            <div class="d-flex gap-2 mt-4">
+                <button type="submit" class="btn btn-primary">Kaydet</button>
+                <a asp-action="Index" class="btn btn-outline-secondary">Listeye Dön</a>
+            </div>
+        </form>
+    </div>
+</div>
